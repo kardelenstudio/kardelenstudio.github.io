@@ -1,0 +1,16 @@
+# Slidewing
+
+> Slidewing is a free-to-play 3D endless ski game by Kardelen Studio, built on real ski physics. Nine mountains, 16 riders, 25 outfits, five modes. No account, no ads, no analytics or tracking in version 1.0; plays offline. Android (including a same-Wi-Fi race for up to four players) and iPhone/iPad (coming soon). Optional in-app purchases are processed by Apple or Google and recorded by RevenueCat under an anonymous ID.
+
+## Pages (English)
+- [Home](https://kardelenstudio.github.io/slidewing/): features and screenshots
+- [Support and FAQ](https://kardelenstudio.github.io/slidewing/support): restoring purchases, refunds, same-Wi-Fi race, saves, supported devices, contact
+- [For parents](https://kardelenstudio.github.io/slidewing/parents): what the game does and does not do, parent gate, store purchase protection
+- [Privacy policy](https://kardelenstudio.github.io/slidewing/privacy)
+- [Terms of use](https://kardelenstudio.github.io/slidewing/terms)
+
+## Turkish (Türkçe)
+- [Ana sayfa](https://kardelenstudio.github.io/slidewing/tr/) · [Destek](https://kardelenstudio.github.io/slidewing/tr/support) · [Ebeveynler](https://kardelenstudio.github.io/slidewing/tr/parents) · [Gizlilik](https://kardelenstudio.github.io/slidewing/tr/privacy) · [Koşullar](https://kardelenstudio.github.io/slidewing/tr/terms)
+
+## Contact
+- aaaomer25@gmail.com
