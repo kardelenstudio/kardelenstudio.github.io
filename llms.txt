@@ -9,7 +9,7 @@
 - [Terms of use (website)](https://kardelenstudio.github.io/terms)
 
 ## Games
-- [Slidewing](https://kardelenstudio.github.io/slidewing/): 3D ski game with real ski physics, nine mountains, 16 riders, no account, no ads in 1.0
+- [Slidewing](https://kardelenstudio.github.io/slidewing/): 3D ski game with real ski physics, nine mountains, 16 riders, no account; no ads on iPhone, optional rewarded ads only on Android
 
 ## Turkish (Türkçe)
 - [Ana sayfa](https://kardelenstudio.github.io/tr/) · [İletişim](https://kardelenstudio.github.io/tr/contact) · [Gizlilik](https://kardelenstudio.github.io/tr/privacy) · [Koşullar](https://kardelenstudio.github.io/tr/terms)
